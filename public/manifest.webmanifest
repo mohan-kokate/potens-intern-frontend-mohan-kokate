@@ -1,0 +1,18 @@
+{
+  "name": "Seva Setu Civic Reporter",
+  "short_name": "Seva Setu",
+  "description": "A bilingual mobile-first PWA for reporting civic issues.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbfcfa",
+  "theme_color": "#0f4c5c",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
